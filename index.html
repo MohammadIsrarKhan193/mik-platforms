@@ -1,166 +1,37 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MÎK Platforms — Technology for a Brighter Tomorrow</title>
-<meta name="description" content="MÎK Platforms builds technology from Afghanistan to the world. Quran Karim and LinguaVox are built and preparing for Google Play; MÎK Messenger, MÎK AI and MÎK Vibe are in development.">
-<meta name="theme-color" content="#0B1220">
-<link rel="canonical" href="https://mikplatforms.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="MÎK Platforms">
-<meta property="og:title" content="MÎK Platforms — Technology for a Brighter Tomorrow">
-<meta property="og:description" content="From Afghanistan to the World. Two apps built and preparing for Google Play, three in development.">
-<meta property="og:url" content="https://mikplatforms.com/">
-<meta name="twitter:card" content="summary">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MÎK Platforms — Technology for a Brighter Tomorrow</title><meta name="description" content="MÎK Platforms builds technology from Afghanistan to the world. Quran Karim and LinguaVox are built and preparing for Google Play; MÎK AI, MÎK Messenger and MÎK Vibe are in development.">
+<meta name="theme-color" content="#0B1220"><link rel="canonical" href="https://mikplatforms.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MÎK Platforms"><meta property="og:title" content="MÎK Platforms — Technology for a Brighter Tomorrow"><meta property="og:description" content="MÎK Platforms builds technology from Afghanistan to the world. Quran Karim and LinguaVox are built and preparing for Google Play; MÎK AI, MÎK Messenger and MÎK Vibe are in development."><meta property="og:url" content="https://mikplatforms.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1220'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='700' text-anchor='middle' fill='%23D4AF37'%3EM%3C/text%3E%3C/svg%3E">
-<style>
-:root{--navy:#0B1220;--navy2:#131c30;--gold:#D4AF37;--white:#F8F7F2;--ink:#1a2233;--muted:#5d6678;--line:rgba(212,175,55,.28);
---serif:Georgia,"Times New Roman",serif;--sans:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;font-family:var(--sans);line-height:1.65;color:var(--ink);background:var(--white);-webkit-text-size-adjust:100%}
-h1,h2,h3{font-family:var(--serif);line-height:1.2;margin:0 0 .6em}
-h1{font-size:clamp(2.1rem,6vw,3.8rem)}h2{font-size:clamp(1.6rem,4vw,2.4rem)}h3{font-size:1.2rem}
-p{margin:0 0 1em}a{color:inherit}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:4px}
-.wrap{width:min(1100px,100% - 2.5rem);margin-inline:auto}
-.skip{position:absolute;left:-999px;top:0;background:var(--gold);color:var(--navy);padding:.6rem 1rem;z-index:100}
-.skip:focus{left:0}
-header{position:sticky;top:0;z-index:50;background:rgba(11,18,32,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;justify-content:space-between;min-height:64px}
-.logo{font-family:var(--serif);font-weight:700;font-size:1.25rem;color:var(--white);text-decoration:none;letter-spacing:.02em}
-.logo span{color:var(--gold)}
-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1.6rem}
-nav a{color:var(--white);text-decoration:none;font-size:.95rem;padding:.4rem 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s}
-nav a:hover{color:var(--gold);border-color:var(--gold)}
-.menu{display:none;background:none;border:1px solid var(--line);color:var(--white);padding:.5rem .9rem;border-radius:8px;font:inherit;cursor:pointer}
-@media(max-width:760px){
-.menu{display:block}
-nav ul{display:none;position:absolute;left:0;right:0;top:100%;background:var(--navy);flex-direction:column;gap:0;padding:.5rem 1.25rem 1rem;border-bottom:1px solid var(--line)}
-nav ul.open{display:flex}
-nav a{display:block;padding:.8rem 0}}
-section{padding:clamp(3.5rem,9vw,6.5rem) 0}
-.dark{background:var(--navy);color:var(--white)}
-.dark p{color:#c9cfdb}
-.eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:.16em;font-size:.78rem;font-weight:600;margin-bottom:1rem}
-#home{background:radial-gradient(1000px 500px at 80% -10%,rgba(212,175,55,.18),transparent 60%),var(--navy);color:var(--white);padding-top:clamp(4rem,12vw,8rem)}
-#home .lead{font-size:1.15rem;color:#c9cfdb;max-width:620px}
-.tag{color:var(--gold);font-family:var(--serif);font-style:italic;font-size:1.2rem;margin-bottom:1.2rem}
-.cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem}
-.btn{display:inline-block;padding:.85rem 1.5rem;border-radius:999px;text-decoration:none;font-weight:600;border:1.5px solid var(--gold);transition:transform .2s,background .2s,color .2s}
-.btn.primary{background:var(--gold);color:var(--navy)}
-.btn.ghost{color:var(--gold)}
-.btn:hover{transform:translateY(-2px)}.btn.ghost:hover{background:rgba(212,175,55,.12)}
-.grid{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.card{background:#fff;border:1px solid #e6e3d8;border-radius:16px;padding:1.6rem;transition:transform .25s,box-shadow .25s,border-color .25s}
-.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(11,18,32,.1);border-color:var(--gold)}
-.dark .card{background:var(--navy2);border-color:var(--line)}
-.dark .card p{color:#c9cfdb}
-.status{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:#7a5f0c;background:rgba(212,175,55,.18);padding:.25rem .7rem;border-radius:999px;margin-bottom:.9rem}
-.dark .status{color:var(--gold)}
-.status.ready,.dark .status.ready{background:var(--gold);color:var(--navy)}
-.status.dev,.dark .status.dev{background:transparent;color:#c9cfdb;border:1px solid rgba(255,255,255,.28)}
-.card.ready,.dark .card.ready{border-color:var(--gold);background:linear-gradient(180deg,rgba(212,175,55,.1),var(--navy2))}
-.grp{margin:2.2rem 0 1rem;font-size:1.05rem;color:var(--gold);font-family:var(--sans);text-transform:uppercase;letter-spacing:.12em}
-.note{font-size:.9rem;color:var(--muted)}.dark .note{color:#9aa3b5}
-.two{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.contact li{margin-bottom:.8rem;list-style:none}.contact{padding:0}
-.contact a{color:var(--gold);text-underline-offset:3px}
-.legal h3{margin-top:1.6rem}
-footer{background:var(--navy);color:#9aa3b5;padding:2rem 0;border-top:1px solid var(--line);font-size:.9rem}
-footer a{color:var(--gold)}
-.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
-.rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.rv{opacity:1;transform:none}}
-</style>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<header>
-<div class="wrap bar">
-<a class="logo" href="#home">MÎK <span>Platforms</span></a>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:ital,wght@0,700;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css"></head><body><header><div class="wrap bar"><a class="logo" href="/">MÎK <span>Platforms</span></a>
 <button class="menu" id="menu" aria-expanded="false" aria-controls="navlist">Menu</button>
-<nav aria-label="Main"><ul id="navlist">
-<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#products">Products</a></li>
-<li><a href="#news">News</a></li><li><a href="#contact">Contact</a></li><li><a href="#legal">Legal</a></li>
-</ul></nav>
-</div>
-</header>
-<main id="main">
-
-<section id="home"><div class="wrap">
-<p class="eyebrow">From Afghanistan to the World</p>
+<nav aria-label="Main"><ul id="navlist"><li><a href="/">Home</a></li><li><a href="/about/">About</a></li><li><a href="/#products">Products</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Legal</a></li></ul></nav></div></header><main>
+<section class="hero"><div class="wrap"><p class="eyebrow">From Afghanistan to the World</p>
+<p class="tagline">One Vision · Many Apps · A Better Tomorrow</p>
 <h1>Technology for a<br>Brighter Tomorrow</h1>
-<p class="lead">MÎK Platforms is an independent technology company building apps and digital tools from Kabul, Afghanistan. Two apps are built and preparing for Google Play, and three more are in development.</p>
-<div class="cta"><a class="btn primary" href="#products">Explore Products</a><a class="btn ghost" href="#contact">Get in Touch</a></div>
-</div></section>
-
-<section id="about"><div class="wrap">
-<p class="eyebrow">About</p><h2>Built independently, with care</h2>
-<div class="two rv">
-<div><p>MÎK Platforms was founded by Mohammad Israr Khan (MÎK), a Flutter and Android developer based in Kabul. The company designs and builds its own apps, with a focus on useful, well-crafted software.</p>
-<p>Everything on this site reflects work in progress. We will share real milestones as they happen.</p></div>
-<div>
-<h3>Mission</h3><p>To build thoughtful technology that serves people, starting from Afghanistan.</p>
-<h3>Vision</h3><p>A world where great software can come from anywhere.</p>
-<h3>Values</h3><p>Honesty about what we build, quality over speed, and respect for the people who use our products.</p>
-</div></div>
-</div></section>
-
-<section id="products" class="dark"><div class="wrap">
-<p class="eyebrow">Products</p><h2>What we are building</h2>
-<p class="note">Two products are built and preparing for their planned Google Play launch. Three are still in development.</p>
-<h3 class="grp">Built · Preparing for Google Play</h3>
-<div class="grid rv">
-<article class="card ready"><span class="status ready">Built · Preparing for Google Play</span><h3>Quran Karim</h3><p>A Quran application developed by MÎK Platforms. Preparing for its planned Google Play launch.</p></article>
-<article class="card ready"><span class="status ready">Built · Preparing for Google Play</span><h3>LinguaVox</h3><p>An AI-powered language-learning application focused on English and Arabic. Preparing for its planned Google Play launch.</p></article>
-</div>
-<h3 class="grp">In development</h3>
-<div class="grid rv">
-<article class="card"><span class="status dev">In development</span><h3>MÎK Messenger</h3><p>Details coming soon.</p></article>
-<article class="card"><span class="status dev">In development</span><h3>MÎK AI</h3><p>Details coming soon.</p></article>
-<article class="card"><span class="status dev">In development</span><h3>MÎK Vibe</h3><p>Details coming soon.</p></article>
+<p class="lead">MÎK Platforms is an independent technology company building beautiful, useful apps from Kabul, Afghanistan — for the world. Two apps are built and preparing for Google Play. Three more are in development.</p>
+<div class="cta"><a class="btn primary" href="#products">Explore Our Apps</a><a class="btn ghost" href="/contact/">Get in Touch</a></div></div></section>
+<section><div class="wrap"><div class="stats rv">
+<div class="stat"><b>5</b>Apps in the family</div><div class="stat"><b>2</b>Built &amp; launch-ready</div><div class="stat"><b>3</b>In development</div><div class="stat"><b>0</b>Ads in our apps</div>
 </div></div></section>
-
-<section id="news"><div class="wrap">
-<p class="eyebrow">News &amp; Updates</p><h2>Announcements</h2>
-<p>No announcements yet. When we have real news, it will appear here first. You can also follow us on our <a href="https://whatsapp.com/channel/0029VbCKdyNKbYMIqq7jYm02" rel="noopener">WhatsApp Channel</a> or <a href="https://www.youtube.com/@mikplatforms" rel="noopener">YouTube</a>.</p>
-</div></section>
-
-<section id="contact" class="dark"><div class="wrap">
-<p class="eyebrow">Contact</p><h2>Get in touch</h2>
-<ul class="contact">
-<li>Email: <a href="mailto:contact@mikplatforms.com">contact@mikplatforms.com</a></li>
-<li>WhatsApp Channel: <a href="https://whatsapp.com/channel/0029VbCKdyNKbYMIqq7jYm02" rel="noopener" target="_blank">Follow our channel</a></li>
-<li>Facebook: <a href="https://www.facebook.com/share/1mU4X9mULM/" rel="noopener" target="_blank">MÎK Platforms on Facebook</a></li>
-<li>YouTube: <a href="https://www.youtube.com/@mikplatforms" rel="noopener" target="_blank">@mikplatforms</a></li>
-</ul></div></section>
-
-<section id="legal" class="legal"><div class="wrap">
-<p class="eyebrow">Legal</p><h2>Privacy &amp; Terms</h2>
-<p class="note">Starter text. Have it reviewed before relying on it, and update it when the site or products change.</p>
-<h3 id="privacy">Privacy</h3>
-<p>This website does not use forms, accounts, or advertising, and we do not knowingly set tracking cookies. If you email us, we receive your message and email address and use them only to reply. Links to WhatsApp, Facebook and YouTube lead to third-party services with their own privacy policies. Each MÎK Platforms app will have its own privacy policy before release.</p>
-<h3 id="terms">Terms</h3>
-<p>Information on this site is provided for general purposes and may change without notice. Products shown may change, and their availability is not guaranteed. The MÎK Platforms name and branding belong to MÎK Platforms. Third-party names belong to their owners.</p>
-</div></section>
-
-</main>
-<footer><div class="wrap">© <span id="yr">2026</span> MÎK Platforms · Technology for a Brighter Tomorrow · <a href="mailto:contact@mikplatforms.com">contact@mikplatforms.com</a></div></footer>
-<script>
-(function(){
-var b=document.getElementById('menu'),l=document.getElementById('navlist');
-b.addEventListener('click',function(){var o=l.classList.toggle('open');b.setAttribute('aria-expanded',o)});
-l.addEventListener('click',function(e){if(e.target.tagName==='A'){l.classList.remove('open');b.setAttribute('aria-expanded','false')}});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&l.classList.contains('open')){l.classList.remove('open');b.setAttribute('aria-expanded','false');b.focus()}});
-document.getElementById('yr').textContent=new Date().getFullYear();
-var r=document.querySelectorAll('.rv');
-if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
-var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
-r.forEach(function(e){io.observe(e)});
-}else{r.forEach(function(e){e.classList.add('in')})}
-})();
-</script>
-</body>
-</html>
+<section id="products" class="dark"><div class="wrap"><p class="eyebrow">Products</p><h2>What we are building</h2>
+<div class="grid rv">
+<article class="card"><span class="status">Built · Preparing for Google Play</span><h3>Quran Karim</h3><p>The complete Holy Quran — 114 Surahs, translations in Pashto, English, Urdu &amp; Dari, audio by 5 reciters, prayer times, Qibla, Hifz Mode and more. No ads, free.</p><a class="more" href="/quran-karim/">Discover Quran Karim →</a></article>
+<article class="card"><span class="status">Built · Preparing for Google Play</span><h3>LinguaVox</h3><p>Learn to speak English with 4 AI tutors, 37 lessons from Beginner to IELTS, voice practice, a daily study plan, XP and streaks.</p><a class="more" href="/linguavox/">Discover LinguaVox →</a></article>
+<article class="card"><span class="status dev">In development</span><h3>MÎK AI</h3><p>Our own AI assistant — intelligence, beautifully simple. Currently in active development.</p><a class="more" href="/mik-ai/">Learn more →</a></article>
+<article class="card"><span class="status dev">In development</span><h3>MÎK Messenger</h3><p>A clean, private way to stay connected. In development.</p><a class="more" href="/mik-messenger/">Learn more →</a></article>
+<article class="card"><span class="status dev">In development</span><h3>MÎK Vibe</h3><p>Our next social experience. In development — details coming soon.</p><a class="more" href="/mik-vibe/">Learn more →</a></article>
+<article class="card"><span class="status dev">Planned</span><h3>MÎK Medical University</h3><p>Our planned step into medical education technology.</p></article>
+</div></div></section>
+<section><div class="wrap two rv"><div><p class="eyebrow">About</p><h2>Built independently, with care</h2><p>Founded by Mohammad Israr Khan (MÎK), a Flutter &amp; Android developer in Kabul, MÎK Platforms designs and builds its own apps — premium, professional, and made to be loved by the people who use them.</p><div class="cta"><a class="btn primary" href="/about/">Our Story</a></div></div>
+<div><img class="heroimg" src="/assets/quran/home_header.jpg" alt="Emerald night mosque skyline — the Quran Karim app artwork"></div></div></section>
+<section class="dark"><div class="wrap"><p class="eyebrow">News</p><h2>Latest</h2><p><strong>December 2026 —</strong> Quran Karim and LinguaVox are built and preparing for their Google Play closed tests. Follow our launch journey on <a style="color:var(--gold)" href="https://www.youtube.com/@mikplatforms" rel="noopener">YouTube</a> and our <a style="color:var(--gold)" href="https://whatsapp.com/channel/0029VbCKdyNKbYMIqq7jYm02" rel="noopener">WhatsApp Channel</a>.</p></div></section>
+</main><footer><div class="wrap"><div class="cols">
+<div><h4>MÎK Platforms</h4><p>One Vision · Many Apps ·<br>A Better Tomorrow</p></div>
+<div><h4>Products</h4><ul><li><a href="/quran-karim/">Quran Karim</a></li><li><a href="/linguavox/">LinguaVox</a></li><li><a href="/mik-ai/">MÎK AI</a></li><li><a href="/mik-messenger/">MÎK Messenger</a></li><li><a href="/mik-vibe/">MÎK Vibe</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="https://www.youtube.com/@mikplatforms" rel="noopener">YouTube</a></li><li><a href="https://www.facebook.com/share/1mU4X9mULM/" rel="noopener">Facebook</a></li></ul></div>
+<div><h4>Legal</h4><ul><li><a href="/privacy/">Website Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/quran-karim/privacy/">Quran Karim Privacy</a></li><li><a href="/linguavox/privacy/">LinguaVox Privacy</a></li></ul></div>
+</div><p style="margin-top:1.8rem">© <span id="yr">2026</span> MÎK Platforms · Kabul, Afghanistan · <a href="mailto:contact@mikplatforms.com">contact@mikplatforms.com</a></p></div></footer>
+<script src="/assets/script.js"></script></body></html>
